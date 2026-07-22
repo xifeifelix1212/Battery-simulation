@@ -13,3 +13,4 @@ commitDetails = commit(repo,Message="Test commit for upload");
 switchBranch(repo,"NewFeature");
 push(repo, Remote = "origin");
 % Add simple comment
+% Add simple comment
