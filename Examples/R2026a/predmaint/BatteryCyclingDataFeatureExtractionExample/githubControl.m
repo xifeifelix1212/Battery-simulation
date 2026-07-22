@@ -9,4 +9,5 @@ modifiedFilesList=repo.ModifiedFiles;
 commitDetails = commit(repo,Message="Test commit for upload");
 
 push(repo,Remote="origin");
+pull(repo)
 % Add simple comment
