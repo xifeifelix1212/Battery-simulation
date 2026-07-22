@@ -11,5 +11,5 @@ modifiedFilesList=repo.ModifiedFiles;
 commitDetails = commit(repo,Message="Test commit for upload");
 
 switchBranch(repo,"NewFeature");
-push(repo);
+push(repo, Remote = "origin");
 % Add simple comment
